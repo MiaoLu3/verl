@@ -1,0 +1,594 @@
+{
+  "model_path": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/verl/checkpoints/merged_hf/qwen3_0.6b_sft_S35x64_fwon8_prop_v1_A_1r_16ep_oci_v1",
+  "split": "train",
+  "num_episodes": 64,
+  "wins": 47,
+  "success_rate": 0.734375,
+  "mean_env_steps": 14.203125,
+  "total_invalid_actions": 20,
+  "by_task_type": {
+    "pick_and_place": {
+      "wins": 18,
+      "total": 19,
+      "success_rate": 0.9473684210526315
+    },
+    "pick_clean_then_place_in_recep": {
+      "wins": 10,
+      "total": 11,
+      "success_rate": 0.9090909090909091
+    },
+    "look_at_obj_in_light": {
+      "wins": 1,
+      "total": 5,
+      "success_rate": 0.2
+    },
+    "pick_cool_then_place_in_recep": {
+      "wins": 5,
+      "total": 8,
+      "success_rate": 0.625
+    },
+    "pick_heat_then_place_in_recep": {
+      "wins": 4,
+      "total": 7,
+      "success_rate": 0.5714285714285714
+    },
+    "pick_two_obj_and_place": {
+      "wins": 9,
+      "total": 14,
+      "success_rate": 0.6428571428571429
+    }
+  },
+  "sampling_params": {
+    "temperature": 0.4,
+    "top_p": 1.0,
+    "top_k": -1,
+    "logprobs": false,
+    "repetition_penalty": 1.0,
+    "max_tokens": 4096
+  },
+  "args": {
+    "model_path": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/verl/checkpoints/merged_hf/qwen3_0.6b_sft_S35x64_fwon8_prop_v1_A_1r_16ep_oci_v1",
+    "tp": 1,
+    "max_model_len": 16384,
+    "gpu_memory_utilization": 0.85,
+    "enforce_eager": true,
+    "dtype": "bfloat16",
+    "alf_config_path": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/verl/recipe/alfworld/config_tw.yaml",
+    "pool_size": 32,
+    "concurrency": 32,
+    "seed_base": 1042,
+    "history_length": 0,
+    "max_steps": 50,
+    "split": "train",
+    "max_samples": -1,
+    "prompt_length": 4096,
+    "response_length": 12288,
+    "max_assistant_turns": 50,
+    "max_user_turns": 50,
+    "max_tokens_per_turn": 4096,
+    "temperature": 0.4,
+    "top_p": 1.0,
+    "top_k": -1,
+    "dump_dir": "",
+    "summary_path": "",
+    "num_cpus": 16,
+    "teacher_rollout_dir": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/verl/student_rollouts/dagger_qwen3_0.6b_S35x64_A_1r_16ep_on_B_4154822_20260428_143642",
+    "ckpt_step": -1,
+    "rollouts_per_game": 1,
+    "gamefile_filter_json": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/verl/sft_data/splits/S35x64_fwon8_prop_v1/B_gids.json"
+  },
+  "results": [
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-SoapBottle-None-Toilet-412/trial_T20190908_123003_385685/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 8,
+      "num_invalid_actions": 0,
+      "env_steps": 4
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-CreditCard-None-Sofa-220/trial_T20190909_110856_321744/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 8,
+      "num_invalid_actions": 0,
+      "env_steps": 4
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-Laptop-None-Sofa-216/trial_T20190907_014811_569477/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 10,
+      "num_invalid_actions": 0,
+      "env_steps": 5
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-401/trial_T20190908_215223_949164/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 8,
+      "num_invalid_actions": 0,
+      "env_steps": 4
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-KeyChain-None-Sofa-225/trial_T20190908_131143_093789/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 12,
+      "num_invalid_actions": 0,
+      "env_steps": 6
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-ToiletPaper-None-Toilet-419/trial_T20190908_002335_756186/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 12,
+      "num_invalid_actions": 0,
+      "env_steps": 6
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-Pen-None-Drawer-305/trial_T20190907_224041_853486/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 10,
+      "num_invalid_actions": 0,
+      "env_steps": 5
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-Candle-None-Toilet-409/trial_T20190908_014219_052080/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 10,
+      "num_invalid_actions": 0,
+      "env_steps": 5
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-TissueBox-None-Toilet-402/trial_T20190908_055936_625704/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 22,
+      "num_invalid_actions": 0,
+      "env_steps": 11
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-Book-None-Sofa-202/trial_T20190907_043652_096323/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 12,
+      "num_invalid_actions": 0,
+      "env_steps": 6
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Egg-None-GarbageCan-11/trial_T20190906_180918_337235/game.tw-pddl",
+      "task_type": "pick_clean_then_place_in_recep",
+      "won": true,
+      "num_turns": 18,
+      "num_invalid_actions": 0,
+      "env_steps": 9
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-420/trial_T20190908_155604_414982/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 14,
+      "num_invalid_actions": 0,
+      "env_steps": 7
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-KeyChain-None-Sofa-228/trial_T20190908_122649_115988/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 16,
+      "num_invalid_actions": 0,
+      "env_steps": 8
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-DishSponge-None-Cabinet-5/trial_T20190906_192916_142208/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 14,
+      "num_invalid_actions": 0,
+      "env_steps": 7
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-RemoteControl-None-ArmChair-206/trial_T20190909_035950_335914/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 26,
+      "num_invalid_actions": 0,
+      "env_steps": 13
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Egg-None-Fridge-25/trial_T20190907_223448_075501/game.tw-pddl",
+      "task_type": "pick_clean_then_place_in_recep",
+      "won": true,
+      "num_turns": 16,
+      "num_invalid_actions": 0,
+      "env_steps": 8
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Spoon-None-DiningTable-20/trial_T20190909_034621_566395/game.tw-pddl",
+      "task_type": "pick_clean_then_place_in_recep",
+      "won": true,
+      "num_turns": 18,
+      "num_invalid_actions": 0,
+      "env_steps": 9
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Ladle-None-Drawer-27/trial_T20190906_211430_653311/game.tw-pddl",
+      "task_type": "pick_clean_then_place_in_recep",
+      "won": true,
+      "num_turns": 22,
+      "num_invalid_actions": 0,
+      "env_steps": 11
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/look_at_obj_in_light-Bowl-None-DeskLamp-307/trial_T20190908_204844_162083/game.tw-pddl",
+      "task_type": "look_at_obj_in_light",
+      "won": true,
+      "num_turns": 20,
+      "num_invalid_actions": 0,
+      "env_steps": 10
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-Statue-None-CoffeeTable-229/trial_T20190908_132906_260131/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 28,
+      "num_invalid_actions": 0,
+      "env_steps": 14
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-AlarmClock-None-Shelf-320/trial_T20190907_121126_621870/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 20,
+      "num_invalid_actions": 0,
+      "env_steps": 10
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-TissueBox-None-SideTable-229/trial_T20190908_114048_231845/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 8,
+      "num_invalid_actions": 0,
+      "env_steps": 4
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Bowl-None-Microwave-30/trial_T20190907_063817_005458/game.tw-pddl",
+      "task_type": "pick_clean_then_place_in_recep",
+      "won": true,
+      "num_turns": 18,
+      "num_invalid_actions": 0,
+      "env_steps": 9
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Tomato-None-CounterTop-14/trial_T20190909_012732_375728/game.tw-pddl",
+      "task_type": "pick_clean_then_place_in_recep",
+      "won": true,
+      "num_turns": 14,
+      "num_invalid_actions": 0,
+      "env_steps": 7
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Spoon-None-Drawer-8/trial_T20190907_152013_707870/game.tw-pddl",
+      "task_type": "pick_clean_then_place_in_recep",
+      "won": true,
+      "num_turns": 18,
+      "num_invalid_actions": 0,
+      "env_steps": 9
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-SoapBottle-None-Toilet-429/trial_T20190911_233558_113756/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": true,
+      "num_turns": 14,
+      "num_invalid_actions": 0,
+      "env_steps": 7
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Lettuce-None-GarbageCan-17/trial_T20190907_114447_447854/game.tw-pddl",
+      "task_type": "pick_cool_then_place_in_recep",
+      "won": true,
+      "num_turns": 16,
+      "num_invalid_actions": 0,
+      "env_steps": 8
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Cloth-None-Drawer-411/trial_T20190907_202148_426436/game.tw-pddl",
+      "task_type": "pick_clean_then_place_in_recep",
+      "won": true,
+      "num_turns": 16,
+      "num_invalid_actions": 0,
+      "env_steps": 8
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-SoapBar-None-Cabinet-428/trial_T20190908_014606_560501/game.tw-pddl",
+      "task_type": "pick_clean_then_place_in_recep",
+      "won": true,
+      "num_turns": 22,
+      "num_invalid_actions": 0,
+      "env_steps": 11
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_heat_then_place_in_recep-Plate-None-SideTable-28/trial_T20190906_222200_918980/game.tw-pddl",
+      "task_type": "pick_heat_then_place_in_recep",
+      "won": true,
+      "num_turns": 16,
+      "num_invalid_actions": 0,
+      "env_steps": 8
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-25/trial_T20190906_235756_721785/game.tw-pddl",
+      "task_type": "pick_heat_then_place_in_recep",
+      "won": true,
+      "num_turns": 14,
+      "num_invalid_actions": 0,
+      "env_steps": 7
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Apple-None-Microwave-23/trial_T20190908_051157_836345/game.tw-pddl",
+      "task_type": "pick_cool_then_place_in_recep",
+      "won": true,
+      "num_turns": 18,
+      "num_invalid_actions": 0,
+      "env_steps": 9
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-2/trial_T20190907_044207_650433/game.tw-pddl",
+      "task_type": "pick_cool_then_place_in_recep",
+      "won": true,
+      "num_turns": 14,
+      "num_invalid_actions": 0,
+      "env_steps": 7
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Knife-None-CounterTop-14/trial_T20190909_153731_809650/game.tw-pddl",
+      "task_type": "pick_clean_then_place_in_recep",
+      "won": false,
+      "num_turns": 54,
+      "num_invalid_actions": 0,
+      "env_steps": 27
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_heat_then_place_in_recep-Bread-None-Fridge-15/trial_T20190906_215435_171947/game.tw-pddl",
+      "task_type": "pick_heat_then_place_in_recep",
+      "won": true,
+      "num_turns": 16,
+      "num_invalid_actions": 0,
+      "env_steps": 8
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/look_at_obj_in_light-Bowl-None-DeskLamp-323/trial_T20190908_024019_183353/game.tw-pddl",
+      "task_type": "look_at_obj_in_light",
+      "won": false,
+      "num_turns": 62,
+      "num_invalid_actions": 0,
+      "env_steps": 31
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_two_obj_and_place-RemoteControl-None-Sofa-212/trial_T20190907_235309_480100/game.tw-pddl",
+      "task_type": "pick_two_obj_and_place",
+      "won": true,
+      "num_turns": 22,
+      "num_invalid_actions": 0,
+      "env_steps": 11
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_heat_then_place_in_recep-Cup-None-Cabinet-30/trial_T20190906_200229_166300/game.tw-pddl",
+      "task_type": "pick_heat_then_place_in_recep",
+      "won": true,
+      "num_turns": 20,
+      "num_invalid_actions": 0,
+      "env_steps": 10
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-15/trial_T20190907_082803_736076/game.tw-pddl",
+      "task_type": "pick_cool_then_place_in_recep",
+      "won": true,
+      "num_turns": 20,
+      "num_invalid_actions": 0,
+      "env_steps": 10
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Tomato-None-DiningTable-11/trial_T20190908_215900_237409/game.tw-pddl",
+      "task_type": "pick_cool_then_place_in_recep",
+      "won": true,
+      "num_turns": 18,
+      "num_invalid_actions": 0,
+      "env_steps": 9
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Tomato-None-DiningTable-4/trial_T20190907_142450_863509/game.tw-pddl",
+      "task_type": "pick_clean_then_place_in_recep",
+      "won": true,
+      "num_turns": 32,
+      "num_invalid_actions": 0,
+      "env_steps": 16
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_heat_then_place_in_recep-Potato-None-GarbageCan-19/trial_T20190907_073005_559245/game.tw-pddl",
+      "task_type": "pick_heat_then_place_in_recep",
+      "won": false,
+      "num_turns": 46,
+      "num_invalid_actions": 0,
+      "env_steps": 23
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Pot-None-Shelf-7/trial_T20190907_025100_880574/game.tw-pddl",
+      "task_type": "pick_cool_then_place_in_recep",
+      "won": false,
+      "num_turns": 46,
+      "num_invalid_actions": 0,
+      "env_steps": 23
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_heat_then_place_in_recep-Egg-None-SideTable-28/trial_T20190908_115525_985140/game.tw-pddl",
+      "task_type": "pick_heat_then_place_in_recep",
+      "won": false,
+      "num_turns": 48,
+      "num_invalid_actions": 8,
+      "env_steps": 24
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-30/trial_T20190908_044350_359469/game.tw-pddl",
+      "task_type": "pick_heat_then_place_in_recep",
+      "won": false,
+      "num_turns": 36,
+      "num_invalid_actions": 0,
+      "env_steps": 18
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190911_213113_817208/game.tw-pddl",
+      "task_type": "pick_two_obj_and_place",
+      "won": true,
+      "num_turns": 44,
+      "num_invalid_actions": 0,
+      "env_steps": 22
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Tomato-None-Microwave-18/trial_T20190909_012450_473555/game.tw-pddl",
+      "task_type": "pick_cool_then_place_in_recep",
+      "won": false,
+      "num_turns": 44,
+      "num_invalid_actions": 7,
+      "env_steps": 21
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_two_obj_and_place-SoapBottle-None-Toilet-408/trial_T20190910_093824_432980/game.tw-pddl",
+      "task_type": "pick_two_obj_and_place",
+      "won": true,
+      "num_turns": 36,
+      "num_invalid_actions": 0,
+      "env_steps": 18
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_two_obj_and_place-SoapBottle-None-CounterTop-407/trial_T20190908_055449_353538/game.tw-pddl",
+      "task_type": "pick_two_obj_and_place",
+      "won": true,
+      "num_turns": 44,
+      "num_invalid_actions": 0,
+      "env_steps": 22
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-17/trial_T20190908_204151_818156/game.tw-pddl",
+      "task_type": "pick_cool_then_place_in_recep",
+      "won": false,
+      "num_turns": 36,
+      "num_invalid_actions": 1,
+      "env_steps": 17
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_two_obj_and_place-CreditCard-None-CoffeeTable-217/trial_T20190911_185442_429428/game.tw-pddl",
+      "task_type": "pick_two_obj_and_place",
+      "won": true,
+      "num_turns": 64,
+      "num_invalid_actions": 0,
+      "env_steps": 32
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_two_obj_and_place-RemoteControl-None-Sofa-206/trial_T20190909_095001_569701/game.tw-pddl",
+      "task_type": "pick_two_obj_and_place",
+      "won": true,
+      "num_turns": 24,
+      "num_invalid_actions": 0,
+      "env_steps": 12
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/look_at_obj_in_light-Pen-None-DeskLamp-320/trial_T20190908_111534_544781/game.tw-pddl",
+      "task_type": "look_at_obj_in_light",
+      "won": false,
+      "num_turns": 62,
+      "num_invalid_actions": 0,
+      "env_steps": 30
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/look_at_obj_in_light-Pillow-None-DeskLamp-303/trial_T20190907_034918_885162/game.tw-pddl",
+      "task_type": "look_at_obj_in_light",
+      "won": false,
+      "num_turns": 40,
+      "num_invalid_actions": 1,
+      "env_steps": 20
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/look_at_obj_in_light-Laptop-None-DeskLamp-317/trial_T20190909_001901_917364/game.tw-pddl",
+      "task_type": "look_at_obj_in_light",
+      "won": false,
+      "num_turns": 46,
+      "num_invalid_actions": 0,
+      "env_steps": 22
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_two_obj_and_place-Statue-None-SideTable-214/trial_T20190909_065706_103190/game.tw-pddl",
+      "task_type": "pick_two_obj_and_place",
+      "won": true,
+      "num_turns": 56,
+      "num_invalid_actions": 0,
+      "env_steps": 28
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_two_obj_and_place-CreditCard-None-ArmChair-221/trial_T20190907_161645_456905/game.tw-pddl",
+      "task_type": "pick_two_obj_and_place",
+      "won": false,
+      "num_turns": 72,
+      "num_invalid_actions": 0,
+      "env_steps": 35
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_two_obj_and_place-ToiletPaper-None-Cabinet-428/trial_T20190907_172619_990586/game.tw-pddl",
+      "task_type": "pick_two_obj_and_place",
+      "won": true,
+      "num_turns": 54,
+      "num_invalid_actions": 0,
+      "env_steps": 27
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_two_obj_and_place-CellPhone-None-Bed-314/trial_T20190909_013349_694646/game.tw-pddl",
+      "task_type": "pick_two_obj_and_place",
+      "won": false,
+      "num_turns": 68,
+      "num_invalid_actions": 0,
+      "env_steps": 33
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_two_obj_and_place-SoapBar-None-Toilet-417/trial_T20190908_191404_294748/game.tw-pddl",
+      "task_type": "pick_two_obj_and_place",
+      "won": false,
+      "num_turns": 58,
+      "num_invalid_actions": 0,
+      "env_steps": 29
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_two_obj_and_place-ToiletPaper-None-Drawer-423/trial_T20190907_111333_143099/game.tw-pddl",
+      "task_type": "pick_two_obj_and_place",
+      "won": false,
+      "num_turns": 52,
+      "num_invalid_actions": 0,
+      "env_steps": 26
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_two_obj_and_place-ToiletPaper-None-Toilet-415/trial_T20190908_080148_528030/game.tw-pddl",
+      "task_type": "pick_two_obj_and_place",
+      "won": false,
+      "num_turns": 60,
+      "num_invalid_actions": 0,
+      "env_steps": 30
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_two_obj_and_place-AlarmClock-None-Shelf-316/trial_T20190909_010454_432892/game.tw-pddl",
+      "task_type": "pick_two_obj_and_place",
+      "won": true,
+      "num_turns": 32,
+      "num_invalid_actions": 1,
+      "env_steps": 16
+    },
+    {
+      "gamefile": "/lustre/fs1/portfolios/nvr/projects/nvr_lpr_agentic/users/miaol/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-Box-None-Dresser-224/trial_T20190907_164025_332377/game.tw-pddl",
+      "task_type": "pick_and_place",
+      "won": false,
+      "num_turns": 8,
+      "num_invalid_actions": 2,
+      "env_steps": 3
+    }
+  ]
+}
