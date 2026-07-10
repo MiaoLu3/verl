@@ -5,7 +5,11 @@
 set -x
 ulimit -n 65535
 
-PROJECT_DIR="/scratch/m000069-pm05/miaolu/verl"
+# Resolve PROJECT_DIR from this script's own location so the launcher
+# is portable across clusters (each cluster's verl checkout sits at a
+# different prefix). Override via $PROJECT_DIR env var if needed.
+_RUN_ALFWORLD_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_DIR="${PROJECT_DIR:-$(cd "${_RUN_ALFWORLD_DIR}/../.." && pwd)}"
 CONFIG_PATH="${PROJECT_DIR}/recipe/alfworld/configs"
 ALFWORLD_RECIPE_DIR="${PROJECT_DIR}/recipe/alfworld"
 

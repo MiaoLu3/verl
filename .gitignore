@@ -137,3 +137,7 @@ trajectories
 slurm-*.err
 slurm-*.out
 playground_*/
+student_rollouts/
+results/
+sft_data/dagger/
+sft_data/splits/
